@@ -1,0 +1,9 @@
+# Dependencias y compilados de React
+node_modules/
+frontend/dist/
+
+# Caché y entornos virtuales de Python
+__pycache__/
+*.py[cod]
+venv/
+.env
